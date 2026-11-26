@@ -10,7 +10,10 @@ async function fetchPage(url) {
         timeout: 10000,
         maxRedirects: 5,
         responseType: 'text',
-        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; CompanyScraper/1.0)' },
+                headers: {
+          'User-Agent': 'Mozilla/5.0 (compatible; CompanyScraper/1.0)',
+          Accept: 'text/html,application/xhtml+xml',
+        },
         validateStatus: () => true,
       });
 
